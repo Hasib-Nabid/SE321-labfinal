@@ -1,0 +1,11 @@
+CREATE DATABASE diu;
+
+USE diu;
+
+CREATE TABLE reg (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    full_name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL UNIQUE,
+    dob DATE NOT NULL,
+    password VARCHAR(255) NOT NULL
+);
